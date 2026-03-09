@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Deana Yordanova: Crown, Grace, Presence</title>
+<meta name="description" content="Луксозен дигитален портрет за Деана Йорданова – модел, носителка на международни титли и модерна майка." />
+
+<!--
+  GITHUB PAGES SHARE SETUP
+  След публикуване смени:
+  - <username>
+  - <repo>
+  Пример:
+  https://<username>.github.io/<repo>/
+-->
+<meta property="og:title" content="Deana Yordanova: Crown, Grace, Presence" />
+<meta property="og:description" content="Луксозен дигитален portrait page за Деана Йорданова." />
+<meta property="og:type" content="article" />
+<meta property="og:locale" content="bg_BG" />
+<meta property="og:url" content="https://<username>.github.io/<repo>/" />
+<meta property="og:image" content="https://<username>.github.io/<repo>/deana-share.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Deana Yordanova – featured portrait" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Deana Yordanova: Crown, Grace, Presence" />
+<meta name="twitter:description" content="Луксозен дигитален portrait page за Деана Йорданова." />
+<meta name="twitter:image" content="https://<username>.github.io/<repo>/deana-share.jpg" />
+
+<style>
+  :root{
+    --bg:#06070b;
+    --bg2:#101321;
+    --paper:rgba(255,255,255,.06);
+    --paper-2:rgba(255,255,255,.12);
+    --line:rgba(255,255,255,.14);
+    --text:#f4f1ea;
+    --muted:rgba(244,241,234,.74);
+    --gold:#d6b36a;
+    --gold-soft:rgba(214,179,106,.22);
+    --rose:#c68ab3;
+    --shadow:0 24px 56px rgba(0,0,0,.45);
+  }
+
+  [data-theme="light"]{
+    --bg:#f7f2eb;
+    --bg2:#fffdf9;
+    --paper:rgba(26,18,10,.05);
+    --paper-2:rgba(26,18,10,.09);
+    --line:rgba(26,18,10,.12);
+    --text:#18130e;
+    --muted:rgba(24,19,14,.70);
+    --gold:#a97b27;
+    --gold-soft:rgba(169,123,39,.16);
+    --rose:#a15a86;
+    --shadow:0 18px 44px rgba(20,16,12,.14);
+  }
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family: ui-serif, Georgia, "Times New Roman", serif;
+    color:var(--text);
+    line-height:1.8;
+    background:
+      radial-gradient(900px 500px at 12% 8%, rgba(214,179,106,.16), transparent 55%),
+      radial-gradient(900px 600px at 88% 15%, rgba(198,138,179,.12), transparent 55%),
+      linear-gradient(180deg, var(--bg), var(--bg2));
+  }
+
+  .wrap{max-width:1100px;margin:0 auto;padding:26px 16px 68px}
+
+  .topbar{
+    display:flex;
+    align-items:flex-start;
+    justify-content:space-between;
+    gap:18px;
+    margin-bottom:18px;
+    flex-wrap:wrap;
+  }
+
+  .kicker{
+    margin:0 0 10px;
+    font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    font-size:11px;
+    color:var(--muted);
+  }
+
+  h1{
+    margin:0;
+    font-size:clamp(30px,4.6vw,56px);
+    line-height:1.04;
+    letter-spacing:.02em;
+    max-width:11ch;
+  }
+
+  .deck{
+    margin:14px 0 0;
+    max-width:68ch;
+    font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    font-size:16px;
+    color:var(--muted);
+  }
+
+  .actions{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    justify-content:flex-end;
+  }
+
+  .pill, .lang-select{
+    border:1px solid var(--line);
+    background:linear-gradient(180deg, var(--paper-2), var(--paper));
+    color:var(--text);
+    box-shadow:var(--shadow);
+    border-radius:999px;
+    min-height:42px;
+    padding:10px 14px;
+    font-size:13.5px;
+    font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  }
+
+  .pill{
+    cursor:pointer;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    transition:transform .08s ease, border-color .2s ease, background .2s ease;
+  }
+  .pill:hover{transform:translateY(-1px);border-color:var(--gold)}
+  .pill:active{transform:translateY(0)}
+
+  .lang-select{cursor:pointer;appearance:none}
+
+  .dot{
+    width:8px;height:8px;border-radius:50%;display:inline-block;background:var(--gold);
+    box-shadow:0 0 0 4px var(--gold-soft);
+  }
+  .dot.rose{
+    background:var(--rose);
+    box-shadow:0 0 0 4px rgba(198,138,179,.18);
+  }
+
+  .card{
+    border:1px solid var(--line);
+    background:linear-gradient(180deg, var(--paper-2), var(--paper));
+    border-radius:22px;
+    box-shadow:var(--shadow);
+    overflow:hidden;
+    backdrop-filter: blur(10px);
+  }
+
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    gap:0;
+  }
+
+  .hero-visual{position:relative;min-height:100%}
+  .hero-visual img{display:block;width:100%;height:100%;object-fit:cover;min-height:620px}
+
+  .hero-badge{
+    position:absolute;
+    left:22px;
+    bottom:22px;
+    padding:10px 14px;
+    border-radius:999px;
+    border:1px solid rgba(255,255,255,.18);
+    background:rgba(10,10,14,.34);
+    color:#fff;
+    backdrop-filter:blur(10px);
+    font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+  }
+
+  .hero-copy{padding:28px 28px 30px}
+
+  .lead{
+    font-size:20px;
+    margin:0 0 18px;
+  }
+
+  .meta{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
+    margin:22px 0 12px;
+  }
+
+  .meta-box{
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:14px;
+    background:rgba(255,255,255,.03);
+  }
+
+  .meta-label{
+    display:block;
+    font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    font-size:11px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin-bottom:6px;
+  }
+
+  .meta-value{font-size:17px}
+
+  article{padding:8px 28px 30px}
+
+  h2{
+    margin:26px 0 10px;
+    font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    font-size:16px;
+    letter-spacing:.04em;
+    text-transform:uppercase;
+  }
+
+  p{margin:14px 0;font-size:18px}
+
+  .quote{
+    margin:22px 0;
+    padding:18px 18px 18px 20px;
+    border-left:3px solid var(--gold);
+    border-radius:14px;
+    background:rgba(255,255,255,.04);
+    font-size:20px;
+    font-style:italic;
+  }
+
+  figure{margin:20px 0}
+  .figure-card{
+    border:1px solid var(--line);
+    border-radius:18px;
+    overflow:hidden;
+    background:rgba(255,255,255,.03);
+  }
+  .figure-card img{width:100%;display:block;height:auto}
+  figcaption{
+    padding:10px 12px;
+    border-top:1px solid var(--line);
+    color:var(--muted);
+    font-size:12.5px;
+    font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  }
+
+  .gallery-2{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+    margin:20px 0;
+  }
+
+  .footer-note{
+    margin-top:28px;
+    padding-top:18px;
+    border-top:1px solid var(--line);
+    color:var(--muted);
+    font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    font-size:13px;
+  }
+
+  audio{display:none}
+
+  @media (max-width:860px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-visual img{min-height:460px}
+  }
+
+  @media (max-width:680px){
+    .meta,.gallery-2{grid-template-columns:1fr}
+    .hero-copy, article{padding-left:18px;padding-right:18px}
+    h1{max-width:none}
+  }
+</style>
+</head>
+<body data-theme="dark">
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <p class="kicker" data-i18n="kicker">High-Life / Digital Portrait</p>
+        <h1 data-i18n="title">Deana Yordanova: Crown, Grace, Presence</h1>
+        <p class="deck" data-i18n="deck">Луксозен дигитален портрет за жена, която съчетава конкурсна корона, модна дисциплина и елегантното самочувствие на модерното майчинство.</p>
+      </div>
+
+      <div class="actions">
+        <button class="pill" id="themeBtn" type="button" title="Светла/тъмна тема">
+          <span class="dot" aria-hidden="true"></span>
+          <span data-i18n="theme">Тема</span>
+        </button>
+        <button class="pill" id="musicBtn" type="button" title="Пусни/спри музика">
+          <span class="dot rose" aria-hidden="true"></span>
+          <span id="musicLabel">Музика: OFF</span>
+        </button>
+        <select class="lang-select" id="langSelect" aria-label="Language selector">
+          <option value="bg">Български</option>
+          <option value="en">English</option>
+          <option value="fr">Français</option>
+          <option value="it">Italiano</option>
+          <option value="de">Deutsch</option>
+          <option value="tr">Türkçe</option>
+          <option value="ar">العربية</option>
+          <option value="zh">中文</option>
+          <option value="ru">Русский</option>
+        </select>
+      </div>
+    </div>
+
+    <section class="card">
+      <div class="hero-grid">
+        <div class="hero-visual">
+          <img src="deana-01.jpg" alt="Deana Yordanova – portrait" />
+          <div class="hero-badge" data-i18n="badge">Beauty. Titles. Motherhood.</div>
+        </div>
+
+        <div class="hero-copy">
+          <p class="lead" data-i18n="lead">Има жени, които просто присъстват в кадъра. И има жени, които променят температурата на самия кадър. Деана Йорданова принадлежи към вторите.</p>
+
+          <div class="meta">
+            <div class="meta-box">
+              <span class="meta-label" data-i18n="metaBornLabel">Born</span>
+              <span class="meta-value" data-i18n="metaBornValue">1996 · Bulgaria</span>
+            </div>
+            <div class="meta-box">
+              <span class="meta-label" data-i18n="metaKnownLabel">Known for</span>
+              <span class="meta-value" data-i18n="metaKnownValue">Modeling · Beauty titles · Digital presence</span>
+            </div>
+            <div class="meta-box">
+              <span class="meta-label" data-i18n="metaTitlesLabel">Highlights</span>
+              <span class="meta-value" data-i18n="metaTitlesValue">Miss Europe 2019 · Top Model of the World 2017</span>
+            </div>
+            <div class="meta-box">
+              <span class="meta-label" data-i18n="metaRoleLabel">Identity</span>
+              <span class="meta-value" data-i18n="metaRoleValue">Young mother with a polished public image</span>
+            </div>
+          </div>
+
+          <p data-i18n="intro1">В нейния публичен образ се срещат няколко различни линии — конкурсната елегантност, модната острота, социалната видимост и личната мекота на жена, която е и майка. Именно това съчетание прави профила ѝ въздействащ: не просто красота, а красота с история, дисциплина и посока.</p>
+          <p data-i18n="intro2">Корони, титли, фотосесии и дигитално присъствие са видимата част. Под тях стои последователно изградено усещане за стил, което не изглежда случайно, а режисирано с усет към впечатлението.</p>
+        </div>
+      </div>
+
+      <article>
+        <figure class="figure-card">
+          <img src="deana-02.jpg" alt="Deana Yordanova – editorial portrait" loading="lazy" />
+          <figcaption data-i18n="caption1">Фотогеничност, която не моли за внимание, а го управлява.</figcaption>
+        </figure>
+
+        <h2 data-i18n="section1Title">A profile built in light</h2>
+        <p data-i18n="section1P1">Деана Йорданова е от онзи тип съвременни публични личности, при които визуалното присъствие е не просто даденост, а капитал. Тя умее да превръща камерата в съюзник, а сцената — в естествено продължение на личния си ритъм. В това има нещо повече от поза. Има контрол, повторяемост и разпознаваем стил.</p>
+        <p data-i18n="section1P2">Когато една жена премине през модни подиуми, конкурси за красота и социални платформи, без да изгуби собствената си линия, това вече не е ефимерна популярност. Това е личен бранд, изграден върху постоянство и визуална интелигентност.</p>
+
+        <div class="quote" data-i18n="quote">Тя носи блясъка не като украса, а като естествена среда.</div>
+
+        <h2 data-i18n="section2Title">Titles that frame the narrative</h2>
+        <p data-i18n="section2P1">Сред отличията, с които името ѝ се асоциира, изпъкват Miss Europe 2019 и Top Model of the World 2017 — знаци за международна разпознаваемост и висока конкурсна кондиция. Към тях се добавят Miss Sandanski 2016 и Miss Golden Lady, които очертават по-ранните етапи от нейното израстване като сценично и визуално присъствие.</p>
+        <p data-i18n="section2P2">Тези титли не са само корони в архив. Те създават разказ за последователно движение нагоре — от локалната сцена към по-широкото представяне на женственост, стил и амбиция.</p>
+
+        <div class="gallery-2" aria-label="Gallery">
+          <figure class="figure-card">
+            <img src="deana-03.jpg" alt="Deana Yordanova – glamorous portrait" loading="lazy" />
+            <figcaption data-i18n="caption2">Гламур с увереност, а не с показност.</figcaption>
+          </figure>
+          <figure class="figure-card">
+            <img src="deana-04.jpg" alt="Deana Yordanova – elegant portrait" loading="lazy" />
+            <figcaption data-i18n="caption3">Образ, който остава едновременно фин и запомнящ се.</figcaption>
+          </figure>
+        </div>
+
+        <h2 data-i18n="section3Title">Motherhood without loss of aura</h2>
+        <p data-i18n="section3P1">Едно от най-силните измерения в образа на Деана е, че публичният блясък не отменя личната ѝ роля на майка. Напротив — добавя контрапункт. В дигиталната епоха този баланс е труден за постигане: да бъдеш едновременно естетически безупречна, социално активна и човешки достъпна.</p>
+        <p data-i18n="section3P2">Именно тук нейният образ печели допълнителна дълбочина. Тя не изглежда като фигура, останала само в рамката на конкурсната биография. Изглежда като жена, която носи етапите на живота си с еднаква фотогеничност — сцената, ежедневието и майчинството.</p>
+
+        <h2 data-i18n="section4Title">The algorithm of elegance</h2>
+        <p data-i18n="section4P1">Присъствието ѝ в социалните мрежи показва разбиране за новата публичност. Снимките и видеата не действат хаотично, а като елементи от поддържан визуален свят — красив, личен, но и ясно куриран. Това е важната разлика между споделяне и позициониране.</p>
+        <p data-i18n="section4P2">При Деана дигиталният образ не изглежда случаен. Той е полиран, но не студен; елегантен, но не дистанциран. Така се ражда модерният high-life портрет — не като старомодна показност, а като контролирано сияние.</p>
+
+        <h2 data-i18n="section5Title">A contemporary feminine signature</h2>
+        <p data-i18n="section5P1">Деана Йорданова впечатлява с рядко съчетание: конкурсна биография, моделско присъствие, майчинска идентичност и способност да остане актуална в бързо сменящата се дигитална среда. Визията при нея не е маска, а език. А стилът — не е епизод, а дисциплина.</p>
+        <p data-i18n="section5P2">Затова този портрет не разказва само за красива млада жена. Разказва за съвременен женски образ, който умее да бъде мек и силен, лъскав и човешки, сценичен и реален — едновременно.</p>
+
+        <p class="footer-note" data-i18n="footer">Проектът е подготвен като самостоятелна HTML страница за GitHub Pages, с поддръжка на музика, смяна на тема и езиков превключвател.</p>
+      </article>
+    </section>
+  </div>
+
+  <audio id="bgMusic" preload="auto" loop>
+    <source src="song.mp3" type="audio/mpeg">
+  </audio>
+
+<script>
+  const body = document.body;
+  const themeBtn = document.getElementById('themeBtn');
+  const musicBtn = document.getElementById('musicBtn');
+  const musicLabel = document.getElementById('musicLabel');
+  const music = document.getElementById('bgMusic');
+  const langSelect = document.getElementById('langSelect');
+
+  const storedTheme = localStorage.getItem('deana-theme');
+  if (storedTheme === 'light' || storedTheme === 'dark') {
+    body.setAttribute('data-theme', storedTheme);
+  }
+
+  themeBtn.addEventListener('click', () => {
+    const next = body.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    body.setAttribute('data-theme', next);
+    localStorage.setItem('deana-theme', next);
+  });
+
+  let musicReady = true;
+  music.addEventListener('error', () => { musicReady = false; });
+
+  function updateMusicLabel(isPlaying){
+    const lang = langSelect.value;
+    const labels = {
+      bg: isPlaying ? 'Музика: ON' : 'Музика: OFF',
+      en: isPlaying ? 'Music: ON' : 'Music: OFF',
+      fr: isPlaying ? 'Musique : ON' : 'Musique : OFF',
+      it: isPlaying ? 'Musica: ON' : 'Musica: OFF',
+      de: isPlaying ? 'Musik: ON' : 'Musik: OFF',
+      tr: isPlaying ? 'Müzik: AÇIK' : 'Müzik: KAPALI',
+      ar: isPlaying ? 'الموسيقى: تشغيل' : 'الموسيقى: إيقاف',
+      zh: isPlaying ? '音乐：开启' : '音乐：关闭',
+      ru: isPlaying ? 'Музыка: ON' : 'Музыка: OFF'
+    };
+    musicLabel.textContent = labels[lang] || labels.bg;
+  }
+
+  musicBtn.addEventListener('click', async () => {
+    if (!musicReady) {
+      alert(langSelect.value === 'bg' ? 'Не намирам song.mp3. Добави файла в същата папка като HTML файла.' : 'song.mp3 was not found in the same folder as the HTML file.');
+      return;
+    }
+    try{
+      if (music.paused) {
+        await music.play();
+        updateMusicLabel(true);
+      } else {
+        music.pause();
+        updateMusicLabel(false);
+      }
+    } catch(err){
+      alert(langSelect.value === 'bg' ? 'Браузърът блокира автоматичния звук. Натисни бутона отново.' : 'The browser blocked audio playback. Press the button again.');
+    }
+  });
+
+  const translations = {
+    bg: {
+      kicker:'High-Life / Digital Portrait',
+      title:'Deana Yordanova: Crown, Grace, Presence',
+      deck:'Луксозен дигитален портрет за жена, която съчетава конкурсна корона, модна дисциплина и елегантното самочувствие на модерното майчинство.',
+      theme:'Тема',
+      badge:'Beauty. Titles. Motherhood.',
+      lead:'Има жени, които просто присъстват в кадъра. И има жени, които променят температурата на самия кадър. Деана Йорданова принадлежи към вторите.',
+      metaBornLabel:'Родена',
+      metaBornValue:'1996 · България',
+      metaKnownLabel:'Разпознаваема с',
+      metaKnownValue:'Моделство · Титли за красота · Дигитално присъствие',
+      metaTitlesLabel:'Акценти',
+      metaTitlesValue:'Miss Europe 2019 · Top Model of the World 2017',
+      metaRoleLabel:'Идентичност',
+      metaRoleValue:'Млада майка с изграден публичен образ',
+      intro1:'В нейния публичен образ се срещат няколко различни линии — конкурсната елегантност, модната острота, социалната видимост и личната мекота на жена, която е и майка. Именно това съчетание прави профила ѝ въздействащ: не просто красота, а красота с история, дисциплина и посока.',
+      intro2:'Корони, титли, фотосесии и дигитално присъствие са видимата част. Под тях стои последователно изградено усещане за стил, което не изглежда случайно, а режисирано с усет към впечатлението.',
+      caption1:'Фотогеничност, която не моли за внимание, а го управлява.',
+      section1Title:'Профил, изграден в светлина',
+      section1P1:'Деана Йорданова е от онзи тип съвременни публични личности, при които визуалното присъствие е не просто даденост, а капитал. Тя умее да превръща камерата в съюзник, а сцената — в естествено продължение на личния си ритъм. В това има нещо повече от поза. Има контрол, повторяемост и разпознаваем стил.',
+      section1P2:'Когато една жена премине през модни подиуми, конкурси за красота и социални платформи, без да изгуби собствената си линия, това вече не е ефимерна популярност. Това е личен бранд, изграден върху постоянство и визуална интелигентност.',
+      quote:'Тя носи блясъка не като украса, а като естествена среда.',
+      section2Title:'Титли, които рамкират разказа',
+      section2P1:'Сред отличията, с които името ѝ се асоциира, изпъкват Miss Europe 2019 и Top Model of the World 2017 — знаци за международна разпознаваемост и висока конкурсна кондиция. Към тях се добавят Miss Sandanski 2016 и Miss Golden Lady, които очертават по-ранните етапи от нейното израстване като сценично и визуално присъствие.',
+      section2P2:'Тези титли не са само корони в архив. Те създават разказ за последователно движение нагоре — от локалната сцена към по-широкото представяне на женственост, стил и амбиция.',
+      caption2:'Гламур с увереност, а не с показност.',
+      caption3:'Образ, който остава едновременно фин и запомнящ се.',
+      section3Title:'Майчинство без загуба на аура',
+      section3P1:'Едно от най-силните измерения в образа на Деана е, че публичният блясък не отменя личната ѝ роля на майка. Напротив — добавя контрапункт. В дигиталната епоха този баланс е труден за постигане: да бъдеш едновременно естетически безупречна, социално активна и човешки достъпна.',
+      section3P2:'Именно тук нейният образ печели допълнителна дълбочина. Тя не изглежда като фигура, останала само в рамката на конкурсната биография. Изглежда като жена, която носи етапите на живота си с еднаква фотогеничност — сцената, ежедневието и майчинството.',
+      section4Title:'Алгоритъмът на елегантността',
+      section4P1:'Присъствието ѝ в социалните мрежи показва разбиране за новата публичност. Снимките и видеата не действат хаотично, а като елементи от поддържан визуален свят — красив, личен, но и ясно куриран. Това е важната разлика между споделяне и позициониране.',
+      section4P2:'При Деана дигиталният образ не изглежда случаен. Той е полиран, но не студен; елегантен, но не дистанциран. Така се ражда модерният high-life портрет — не като старомодна показност, а като контролирано сияние.',
+      section5Title:'Съвременен женски подпис',
+      section5P1:'Деана Йорданова впечатлява с рядко съчетание: конкурсна биография, моделско присъствие, майчинска идентичност и способност да остане актуална в бързо сменящата се дигитална среда. Визията при нея не е маска, а език. А стилът — не е епизод, а дисциплина.',
+      section5P2:'Затова този портрет не разказва само за красива млада жена. Разказва за съвременен женски образ, който умее да бъде мек и силен, лъскав и човешки, сценичен и реален — едновременно.',
+      footer:'Проектът е подготвен като самостоятелна HTML страница за GitHub Pages, с поддръжка на музика, смяна на тема и езиков превключвател.'
+    },
+    en: {
+      kicker:'High-Life / Digital Portrait',
+      title:'Deana Yordanova: Crown, Grace, Presence',
+      deck:'A luxurious digital portrait of a woman who combines pageant prestige, fashion discipline, and the poised confidence of modern motherhood.',
+      theme:'Theme',
+      badge:'Beauty. Titles. Motherhood.',
+      lead:'Some women simply appear in the frame. Others alter the temperature of the frame itself. Deana Yordanova belongs to the latter.',
+      metaBornLabel:'Born',
+      metaBornValue:'1996 · Bulgaria',
+      metaKnownLabel:'Known for',
+      metaKnownValue:'Modeling · Beauty titles · Digital presence',
+      metaTitlesLabel:'Highlights',
+      metaTitlesValue:'Miss Europe 2019 · Top Model of the World 2017',
+      metaRoleLabel:'Identity',
+      metaRoleValue:'Young mother with a polished public image',
+      intro1:'Several lines meet in her public image — pageant elegance, fashion sharpness, digital visibility, and the personal softness of a woman who is also a mother. That combination gives her profile impact: not merely beauty, but beauty with narrative, discipline, and direction.',
+      intro2:'Crowns, titles, photoshoots, and social media visibility are the visible layer. Beneath them stands a carefully built sense of style that feels less accidental than art-directed.',
+      caption1:'Photogenic presence that does not ask for attention but directs it.',
+      section1Title:'A profile built in light',
+      section1P1:'Deana Yordanova belongs to that category of contemporary public figures for whom visual presence is not just a given but a form of capital. She knows how to turn the camera into an ally and the stage into a natural extension of her rhythm. There is more here than pose. There is control, consistency, and a recognizable signature.',
+      section1P2:'When a woman moves through runways, beauty contests, and social platforms without losing her line, the result is no longer fleeting popularity. It becomes a personal brand built on continuity and visual intelligence.',
+      quote:'She wears glamour not as decoration, but as a native climate.',
+      section2Title:'Titles that frame the narrative',
+      section2P1:'Among the distinctions associated with her name, Miss Europe 2019 and Top Model of the World 2017 stand out as markers of international recognition and competitive excellence. Miss Sandanski 2016 and Miss Golden Lady trace the earlier chapters of her rise as a visual and stage presence.',
+      section2P2:'These titles are not just crowns in an archive. They form a narrative of ascent — from local visibility to a broader presentation of femininity, style, and ambition.',
+      caption2:'Glamour with confidence rather than display.',
+      caption3:'An image that remains both refined and memorable.',
+      section3Title:'Motherhood without loss of aura',
+      section3P1:'One of the strongest dimensions of Deana’s image is that public glamour does not cancel her role as a mother. It adds a counterpoint. In the digital era, this balance is difficult to sustain: to remain aesthetically polished, socially active, and personally accessible at once.',
+      section3P2:'That is where her image gains added depth. She does not appear trapped within a pageant biography. She appears as a woman who carries each phase of life with equal photogenic strength — stage, everyday life, and motherhood alike.',
+      section4Title:'The algorithm of elegance',
+      section4P1:'Her presence on social platforms reflects an understanding of new public visibility. Her photos and videos do not operate chaotically, but as pieces of a maintained visual world — beautiful, personal, and clearly curated. That is the difference between posting and positioning.',
+      section4P2:'In Deana’s case, the digital image does not feel random. It is polished without being cold; elegant without being remote. This is how the modern high-life portrait emerges — not as outdated ostentation, but as controlled radiance.',
+      section5Title:'A contemporary feminine signature',
+      section5P1:'Deana Yordanova impresses through a rare combination: pageant history, modeling presence, maternal identity, and the ability to remain current within a rapidly shifting digital environment. In her case, beauty is not a mask but a language. Style is not an episode but a discipline.',
+      section5P2:'That is why this portrait is not only about a beautiful young woman. It is about a contemporary feminine image capable of being soft and strong, glossy and human, staged and real at the same time.',
+      footer:'This project is prepared as a standalone HTML page for GitHub Pages, with music support, theme switching, and a language selector.'
+    },
+    fr: {
+      kicker:'High-Life / Portrait numérique',
+      title:'Deana Yordanova : Couronne, grâce, présence',
+      deck:'Un portrait numérique luxueux d’une femme qui réunit prestige des concours, discipline de mode et assurance élégante de la maternité moderne.',
+      theme:'Thème', badge:'Beauté. Titres. Maternité.', lead:'Certaines femmes apparaissent simplement dans le cadre. D’autres changent la température du cadre lui-même. Deana Yordanova appartient à cette seconde catégorie.', metaBornLabel:'Née', metaBornValue:'1996 · Bulgarie', metaKnownLabel:'Connue pour', metaKnownValue:'Mannequinat · Titres de beauté · Présence numérique', metaTitlesLabel:'Moments forts', metaTitlesValue:'Miss Europe 2019 · Top Model of the World 2017', metaRoleLabel:'Identité', metaRoleValue:'Jeune mère à l’image publique soignée', intro1:'Son image publique réunit plusieurs lignes — l’élégance des concours, la netteté de la mode, la visibilité numérique et la douceur personnelle d’une femme qui est aussi mère. C’est ce mélange qui donne à son profil sa force.', intro2:'Couronnes, titres et séances photo ne sont que la partie visible. En dessous, il y a une esthétique construite avec méthode.', caption1:'Une photogénie qui ne demande pas l’attention, mais la dirige.', section1Title:'Un profil construit dans la lumière', section1P1:'Deana Yordanova fait partie de ces figures publiques contemporaines pour lesquelles la présence visuelle n’est pas un simple atout, mais un capital.', section1P2:'Quand une femme traverse podiums, concours de beauté et réseaux sociaux sans perdre sa ligne, on n’est plus dans la célébrité passagère mais dans une marque personnelle.', quote:'Elle porte le glamour non comme un ornement, mais comme un climat naturel.', section2Title:'Des titres qui structurent le récit', section2P1:'Miss Europe 2019 et Top Model of the World 2017 soulignent une reconnaissance internationale et une vraie puissance de compétition.', section2P2:'Ces titres forment un récit de progression — de la scène locale à une présence plus large de féminité, de style et d’ambition.', caption2:'Du glamour avec assurance, sans ostentation.', caption3:'Une image à la fois fine et mémorable.', section3Title:'La maternité sans perte d’aura', section3P1:'L’un des aspects les plus forts de son image est que le glamour public n’efface pas son identité de mère.', section3P2:'C’est là que son image gagne en profondeur : elle semble porter chaque étape de la vie avec la même photogénie.', section4Title:'L’algorithme de l’élégance', section4P1:'Sa présence sur les réseaux montre une compréhension claire de la nouvelle visibilité publique.', section4P2:'Chez Deana, l’image numérique paraît maîtrisée, élégante et jamais froide.', section5Title:'Une signature féminine contemporaine', section5P1:'Deana Yordanova impressionne par un mélange rare de parcours de concours, présence de mannequin, identité maternelle et actualité numérique.', section5P2:'Ce portrait parle donc d’un visage féminin contemporain, à la fois doux et fort, brillant et humain.', footer:'Le projet est conçu comme une page HTML autonome pour GitHub Pages, avec musique, changement de thème et sélecteur de langue.'
+    },
+    it: {
+      kicker:'High-Life / Ritratto digitale', title:'Deana Yordanova: Corona, grazia, presenza', deck:'Un ritratto digitale lussuoso di una donna che unisce prestigio da concorso, disciplina fashion e la calma sicurezza della maternità moderna.', theme:'Tema', badge:'Bellezza. Titoli. Maternità.', lead:'Ci sono donne che semplicemente entrano nell’inquadratura. E altre che cambiano la temperatura dell’inquadratura stessa. Deana Yordanova appartiene alla seconda categoria.', metaBornLabel:'Nata', metaBornValue:'1996 · Bulgaria', metaKnownLabel:'Nota per', metaKnownValue:'Moda · Titoli di bellezza · Presenza digitale', metaTitlesLabel:'Punti chiave', metaTitlesValue:'Miss Europe 2019 · Top Model of the World 2017', metaRoleLabel:'Identità', metaRoleValue:'Giovane madre con un’immagine pubblica raffinata', intro1:'Nella sua immagine pubblica si incontrano eleganza da concorso, rigore fashion, visibilità social e la dolcezza personale di una donna che è anche madre.', intro2:'Corone, titoli e shooting sono solo la superficie. Sotto c’è uno stile costruito con precisione.', caption1:'Una presenza fotogenica che non chiede attenzione: la governa.', section1Title:'Un profilo costruito nella luce', section1P1:'Deana Yordanova appartiene a quelle figure pubbliche contemporanee per cui la presenza visiva è un capitale.', section1P2:'Quando una donna attraversa passerelle, concorsi e social senza perdere la propria linea, nasce un brand personale.', quote:'Indossa il glamour non come ornamento, ma come ambiente naturale.', section2Title:'Titoli che incorniciano il racconto', section2P1:'Miss Europe 2019 e Top Model of the World 2017 segnalano riconoscimento internazionale e solidità competitiva.', section2P2:'Questi titoli raccontano una traiettoria ascendente, dalla scena locale a un’immagine più ampia di stile e ambizione.', caption2:'Glamour con sicurezza, non con esibizione.', caption3:'Un’immagine insieme delicata e memorabile.', section3Title:'Maternità senza perdere l’aura', section3P1:'Uno degli aspetti più forti della sua immagine è che il glamour pubblico non cancella il ruolo di madre.', section3P2:'Qui la sua immagine acquista profondità: sembra portare ogni fase della vita con la stessa forza fotogenica.', section4Title:'L’algoritmo dell’eleganza', section4P1:'La sua presenza sui social mostra comprensione della nuova visibilità pubblica.', section4P2:'Nel caso di Deana, l’immagine digitale è lucida ma non fredda, elegante ma non distante.', section5Title:'Una firma femminile contemporanea', section5P1:'Deana Yordanova colpisce per una combinazione rara: concorsi, presenza da modella, identità materna e attualità digitale.', section5P2:'Per questo il ritratto parla di una femminilità contemporanea, morbida e forte, luminosa e umana.', footer:'Il progetto è preparato come pagina HTML autonoma per GitHub Pages, con musica, cambio tema e selettore lingua.'
+    },
+    de: {
+      kicker:'High-Life / Digitales Porträt', title:'Deana Yordanova: Krone, Anmut, Präsenz', deck:'Ein luxuriöses digitales Porträt einer Frau, die Wettbewerbsruhm, modische Disziplin und die ruhige Souveränität moderner Mutterschaft verbindet.', theme:'Thema', badge:'Schönheit. Titel. Mutterschaft.', lead:'Manche Frauen erscheinen einfach im Bild. Andere verändern die Temperatur des Bildes selbst. Deana Yordanova gehört zur zweiten Kategorie.', metaBornLabel:'Geboren', metaBornValue:'1996 · Bulgarien', metaKnownLabel:'Bekannt für', metaKnownValue:'Modeling · Schönheitstitel · Digitale Präsenz', metaTitlesLabel:'Höhepunkte', metaTitlesValue:'Miss Europe 2019 · Top Model of the World 2017', metaRoleLabel:'Identität', metaRoleValue:'Junge Mutter mit poliertem öffentlichem Bild', intro1:'In ihrem öffentlichen Bild treffen Wettbewerbs-Eleganz, modische Schärfe, digitale Sichtbarkeit und die persönliche Sanftheit einer Mutter aufeinander.', intro2:'Kronen, Titel und Shootings sind nur die sichtbare Schicht. Darunter liegt ein bewusst aufgebautes Stilgefühl.', caption1:'Eine Fotogenität, die Aufmerksamkeit nicht erbittet, sondern lenkt.', section1Title:'Ein Profil, im Licht gebaut', section1P1:'Deana Yordanova gehört zu jenen zeitgenössischen Persönlichkeiten, für die visuelle Präsenz Kapital ist.', section1P2:'Wer Laufstege, Schönheitswettbewerbe und soziale Plattformen durchschreitet, ohne die eigene Linie zu verlieren, entwickelt eine persönliche Marke.', quote:'Sie trägt Glamour nicht als Schmuck, sondern als natürliche Atmosphäre.', section2Title:'Titel, die die Erzählung rahmen', section2P1:'Miss Europe 2019 und Top Model of the World 2017 markieren internationale Anerkennung und starke Wettbewerbsform.', section2P2:'Diese Titel formen eine Erzählung des Aufstiegs — von lokaler Sichtbarkeit zu breiterer Wirkung.', caption2:'Glamour mit Selbstsicherheit statt Effekthascherei.', caption3:'Ein Bild, das zugleich fein und einprägsam bleibt.', section3Title:'Mutterschaft ohne Verlust der Aura', section3P1:'Eine der stärksten Dimensionen ihres Bildes ist, dass öffentlicher Glamour ihre Rolle als Mutter nicht aufhebt.', section3P2:'Genau hier gewinnt ihr Bild an Tiefe: Bühne, Alltag und Mutterschaft erscheinen in derselben fotogenen Stärke.', section4Title:'Der Algorithmus der Eleganz', section4P1:'Ihre Präsenz in sozialen Medien zeigt ein Verständnis für neue Öffentlichkeit.', section4P2:'Bei Deana wirkt das digitale Bild kuratiert, elegant und nie kalt.', section5Title:'Eine zeitgenössische weibliche Signatur', section5P1:'Deana Yordanova beeindruckt durch die seltene Verbindung von Wettbewerbsbiografie, Modelpräsenz, Mutterrolle und digitaler Aktualität.', section5P2:'Dieses Porträt erzählt daher von einem modernen weiblichen Bild, weich und stark, glänzend und menschlich zugleich.', footer:'Das Projekt ist als eigenständige HTML-Seite für GitHub Pages vorbereitet, mit Musik, Themenwechsel und Sprachumschalter.'
+    },
+    tr: {
+      kicker:'High-Life / Dijital Portre', title:'Deana Yordanova: Taç, zarafet, varlık', deck:'Güzellik yarışması prestijini, moda disiplinini ve modern anneliğin zarif özgüvenini birleştiren bir kadının lüks dijital portresi.', theme:'Tema', badge:'Güzellik. Unvanlar. Annelik.', lead:'Bazı kadınlar sadece kadraja girer. Bazıları ise kadrajın sıcaklığını değiştirir. Deana Yordanova ikinci gruba aittir.', metaBornLabel:'Doğum', metaBornValue:'1996 · Bulgaristan', metaKnownLabel:'Bilinen yönü', metaKnownValue:'Modellik · Güzellik unvanları · Dijital görünürlük', metaTitlesLabel:'Öne çıkanlar', metaTitlesValue:'Miss Europe 2019 · Top Model of the World 2017', metaRoleLabel:'Kimlik', metaRoleValue:'Parlak kamusal imaja sahip genç anne', intro1:'Onun kamusal imgesinde yarışma zarafeti, moda keskinliği, sosyal görünürlük ve anneliğin kişisel yumuşaklığı bir araya gelir.', intro2:'Taçlar ve çekimler görünen katmandır. Altında bilinçli biçimde kurulmuş bir stil vardır.', caption1:'İlgi istemeyen, ilgiyi yöneten fotogenik duruş.', section1Title:'Işık içinde kurulan profil', section1P1:'Deana Yordanova, görsel varlığı sermayeye dönüşen çağdaş kamusal figürlerden biridir.', section1P2:'Podyumlar, yarışmalar ve sosyal ağlar arasında çizgisini koruyan bir kadın artık geçici popülerlik değil, kişisel marka oluşturur.', quote:'Işıltıyı süs olarak değil, doğal iklimi olarak taşır.', section2Title:'Anlatıyı çerçeveleyen unvanlar', section2P1:'Miss Europe 2019 ve Top Model of the World 2017 onun uluslararası görünürlüğünü ve yarışma gücünü işaret eder.', section2P2:'Bu unvanlar yerelden daha geniş bir stil ve hırs anlatısına uzanan yükselişi kurar.', caption2:'Gösterişsiz ama kendinden emin bir ihtişam.', caption3:'Hem zarif hem akılda kalan bir imge.', section3Title:'Aurasını kaybetmeden annelik', section3P1:'Kamuya açık ışıltısının annelik rolünü silmemesi, imgesinin en güçlü yanlarından biridir.', section3P2:'Tam da burada imgesi derinleşir: sahne, gündelik hayat ve annelik aynı fotogenik güçle görünür.', section4Title:'Zarafetin algoritması', section4P1:'Sosyal medya varlığı yeni kamusal görünürlüğü iyi anladığını gösterir.', section4P2:'Deana’da dijital imaj rastlantısal değil; cilalı ama soğuk değil, zarif ama uzak değil.', section5Title:'Çağdaş kadınsı imza', section5P1:'Deana Yordanova; yarışma geçmişi, modellik varlığı, annelik kimliği ve dijital güncelliğiyle etkileyicidir.', section5P2:'Bu nedenle bu portre sadece güzel bir genç kadını değil, çağdaş kadın imgesini anlatır.', footer:'Proje, GitHub Pages için müzik, tema değişimi ve dil seçici içeren bağımsız bir HTML sayfası olarak hazırlandı.'
+    },
+    ar: {
+      kicker:'هاي لايف / بورتريه رقمي', title:'ديانا يوردانوفا: تاج وأناقة وحضور', deck:'بورتريه رقمي فاخر لامرأة تجمع بين هيبة مسابقات الجمال وانضباط الموضة وثقة الأمومة الحديثة.', theme:'السمة', badge:'جمال. ألقاب. أمومة.', lead:'هناك نساء يظهرن فقط داخل الإطار، وهناك من يغيّرن حرارة الإطار نفسه. ديانا يوردانوفا من الفئة الثانية.', metaBornLabel:'الميلاد', metaBornValue:'1996 · بلغاريا', metaKnownLabel:'معروفة بـ', metaKnownValue:'عرض الأزياء · ألقاب الجمال · الحضور الرقمي', metaTitlesLabel:'أبرز المحطات', metaTitlesValue:'Miss Europe 2019 · Top Model of the World 2017', metaRoleLabel:'الهوية', metaRoleValue:'أم شابة ذات صورة عامة مصقولة', intro1:'في صورتها العامة تلتقي أناقة المسابقات وحدّة الموضة والظهور الاجتماعي ورقة الأمومة.', intro2:'التيجان والألقاب والجلسات التصويرية هي الطبقة الظاهرة فقط. وتحتها أسلوب بُني بعناية.', caption1:'حضور فوتوجيني لا يطلب الانتباه بل يوجّهه.', section1Title:'ملف بُني في الضوء', section1P1:'تنتمي ديانا يوردانوفا إلى الشخصيات العامة المعاصرة التي يتحول فيها الحضور البصري إلى رأس مال.', section1P2:'وعندما تعبر امرأة المنصات والمسابقات والشبكات الاجتماعية من دون أن تفقد خطها الخاص، يصبح الأمر علامة شخصية لا شهرة عابرة.', quote:'هي ترتدي البريق لا كزينة، بل كبيئتها الطبيعية.', section2Title:'ألقاب تؤطر الحكاية', section2P1:'تُبرز Miss Europe 2019 وTop Model of the World 2017 حضوراً دولياً واضحاً وقوة تنافسية عالية.', section2P2:'هذه الألقاب تصنع سردية صعود من المشهد المحلي إلى حضور أوسع للأنوثة والطموح والأناقة.', caption2:'بريق واثق من دون استعراض.', caption3:'صورة تبقى رقيقة ولا تُنسى.', section3Title:'أمومة من دون فقدان الهالة', section3P1:'من أقوى عناصر صورتها أن البريق العام لا يلغي هويتها كأم.', section3P2:'هنا تكسب صورتها عمقاً إضافياً، إذ تبدو قادرة على حمل مراحل الحياة كلها بالقوة الفوتوجينية نفسها.', section4Title:'خوارزمية الأناقة', section4P1:'وجودها على المنصات الاجتماعية يكشف فهماً واضحاً لطبيعة الظهور العام الجديد.', section4P2:'في حالة ديانا لا تبدو الصورة الرقمية عشوائية، بل مصقولة وأنيقة من دون برود.', section5Title:'توقيع أنثوي معاصر', section5P1:'تلفت ديانا يوردانوفا الانتباه بمزيج نادر من تاريخ المسابقات والحضور كعارضة والأمومة والقدرة على البقاء معاصرة رقمياً.', section5P2:'لهذا فإن هذا البورتريه لا يتحدث فقط عن امرأة جميلة، بل عن صورة أنثوية معاصرة تجمع بين الرقة والقوة.', footer:'تم إعداد المشروع كصفحة HTML مستقلة لـ GitHub Pages مع الموسيقى وتبديل السمة ومحدد اللغة.'
+    },
+    zh: {
+      kicker:'High-Life / 数字肖像', title:'Deana Yordanova：王冠、优雅、存在感', deck:'一幅奢华的数字肖像，展现一位兼具选美荣耀、时尚自律与现代母性从容气质的女性。', theme:'主题', badge:'美丽。头衔。母性。', lead:'有些女性只是出现在画面中，而另一些女性会改变整个画面的温度。Deana Yordanova 属于后者。', metaBornLabel:'出生', metaBornValue:'1996 · 保加利亚', metaKnownLabel:'以…闻名', metaKnownValue:'模特 · 美丽头衔 · 数字形象', metaTitlesLabel:'亮点', metaTitlesValue:'Miss Europe 2019 · Top Model of the World 2017', metaRoleLabel:'身份', metaRoleValue:'拥有精致公众形象的年轻母亲', intro1:'在她的公众形象中，选美优雅、时尚锋芒、社交可见度与母亲的温柔同时存在。', intro2:'王冠、头衔和拍摄只是表层，之下是被精心塑造的风格感。', caption1:'一种不索取注意力、而是掌控注意力的上镜气质。', section1Title:'在光线中建立的形象', section1P1:'Deana Yordanova 属于这样一类当代公众人物：视觉存在感本身就是资本。', section1P2:'当一位女性穿越秀场、选美和社交平台而不失去自己的线条时，那就不再是短暂的人气，而是个人品牌。', quote:'她佩戴光彩，不是作为装饰，而是作为天然环境。', section2Title:'构成叙事框架的头衔', section2P1:'Miss Europe 2019 与 Top Model of the World 2017 是她国际识别度与竞赛实力的重要标志。', section2P2:'这些头衔构成了一条上升轨迹——从本地舞台走向更广阔的女性魅力、风格与雄心表达。', caption2:'带着自信而非炫耀的华丽。', caption3:'既细腻又令人难忘的形象。', section3Title:'不失光环的母性', section3P1:'她形象中最有力量的一点，是公众光彩并未消解她作为母亲的身份。', section3P2:'正是在这里，她的形象获得了更深层次：舞台、日常与母性，都拥有同样的上镜力量。', section4Title:'优雅的算法', section4P1:'她在社交平台上的存在表明，她理解新时代的公众可见性。', section4P2:'在 Deana 身上，数字形象并不随机，而是精致、优雅且不冷漠。', section5Title:'当代女性化签名', section5P1:'Deana Yordanova 令人印象深刻之处，在于她将选美履历、模特气场、母亲身份与数字时代的持续相关性结合在一起。', section5P2:'因此，这幅肖像讲述的不只是美丽年轻女性，更是一种柔软而强韧、光泽而真实的当代女性形象。', footer:'该项目已制作为适用于 GitHub Pages 的独立 HTML 页面，支持音乐、主题切换和语言选择。'
+    },
+    ru: {
+      kicker:'High-Life / Цифровой портрет', title:'Deana Yordanova: Корона, грация, присутствие', deck:'Роскошный цифровой портрет женщины, сочетающей конкурсный престиж, модельную дисциплину и уверенную мягкость современного материнства.', theme:'Тема', badge:'Красота. Титулы. Материнство.', lead:'Есть женщины, которые просто появляются в кадре. А есть те, кто меняет температуру самого кадра. Деана Йорданова относится ко второй категории.', metaBornLabel:'Родилась', metaBornValue:'1996 · Болгария', metaKnownLabel:'Известна благодаря', metaKnownValue:'Моделиңг · Титулы красоты · Цифровой образ', metaTitlesLabel:'Акценты', metaTitlesValue:'Miss Europe 2019 · Top Model of the World 2017', metaRoleLabel:'Идентичность', metaRoleValue:'Молодая мать с выстроенным публичным образом', intro1:'В её публичном образе встречаются конкурсная элегантность, модная острота, цифровая заметность и личная мягкость женщины, которая является и матерью.', intro2:'Короны, титулы и фотосессии — лишь видимая часть. Под ними находится последовательно созданное чувство стиля.', caption1:'Фотогеничность, которая не просит внимания, а управляет им.', section1Title:'Профиль, выстроенный в свете', section1P1:'Деана Йорданова относится к тем современным публичным фигурам, для которых визуальное присутствие — не просто данность, а капитал.', section1P2:'Когда женщина проходит подиумы, конкурсы красоты и соцсети, не теряя своей линии, это уже не мимолётная популярность, а личный бренд.', quote:'Она носит блеск не как украшение, а как естественную среду.', section2Title:'Титулы, формирующие повествование', section2P1:'Miss Europe 2019 и Top Model of the World 2017 подчёркивают международную узнаваемость и сильную конкурсную форму.', section2P2:'Эти титулы создают историю роста — от локальной сцены к более широкому образу женственности, стиля и амбиции.', caption2:'Гламур с уверенностью, а не с показностью.', caption3:'Образ, который остаётся одновременно тонким и запоминающимся.', section3Title:'Материнство без потери ауры', section3P1:'Одна из самых сильных сторон её образа — публичный блеск не отменяет её роли матери.', section3P2:'Именно здесь образ получает глубину: сцена, повседневность и материнство выглядят равно фотогенично.', section4Title:'Алгоритм элегантности', section4P1:'Её присутствие в социальных сетях показывает понимание новой публичности.', section4P2:'У Деаны цифровой образ выглядит не случайным, а выверенным, элегантным и не холодным.', section5Title:'Современная женская подпись', section5P1:'Деана Йорданова впечатляет редким сочетанием конкурсной биографии, модельного присутствия, материнской идентичности и актуальности в цифровой среде.', section5P2:'Поэтому этот портрет рассказывает не только о красивой молодой женщине, но и о современном женском образе — мягком и сильном одновременно.', footer:'Проект подготовлен как автономная HTML-страница для GitHub Pages с музыкой, переключением темы и выбором языка.'
+    }
+  };
+
+  function applyLanguage(lang){
+    const dict = translations[lang] || translations.bg;
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.querySelectorAll('[data-i18n]').forEach(node => {
+      const key = node.getAttribute('data-i18n');
+      if (dict[key]) node.textContent = dict[key];
+    });
+    localStorage.setItem('deana-lang', lang);
+    updateMusicLabel(!music.paused);
+  }
+
+  const storedLang = localStorage.getItem('deana-lang') || 'bg';
+  langSelect.value = storedLang;
+  applyLanguage(storedLang);
+
+  langSelect.addEventListener('change', (e) => {
+    applyLanguage(e.target.value);
+  });
+</script>
+</body>
+</html>
